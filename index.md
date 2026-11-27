@@ -4,14 +4,22 @@ title: Try it
 ---
 <div class="jumbotron">
   <div class="container">
-    <div class="col-sm-3" style="height: 434px">
+    <div class="col-sm-3">
       <img class="img-responsive center-block" src="/img/kaitai_16x_dark.png" width="256" height="256" alt="[Kaitai logo]" />
-      <div class="well" style="text-align: center; width: 100%; margin-top: 72px">
-        <p><small>
-          0.11 <a href="{% post_url 2025-09-07-kaitai-struct-v0.11-released %}">released 2025-09-07</a>
+      <div class="well" style="text-align: center; width: 100%; margin-top: 20px">
+        <p>
+          <small>
+            0.11 <a href="{% post_url 2025-09-07-kaitai-struct-v0.11-released %}">released 2025-09-07</a>
           </small>
         </p>
         <a href="#download" class="btn btn-primary">Download <i class="fa fa-download"></i></a>
+      </div>
+      <div class="well" style="text-align: center; width: 100%; margin-bottom: 0">
+        <p style="margin: 0">
+          <small>
+            2.0.0-alpha.1 (pre-release) <a href="{% post_url 2026-11-26-kaitai-struct-v2.0.0-alpha.1-released %}">released 2026-11-26</a>
+          </small>
+        </p>
       </div>
     </div>
     <div class="col-sm-9">
