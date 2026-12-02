@@ -495,6 +495,7 @@ sudo apt-get install ./kaitai-struct-compiler_0.11_all.deb</pre>
                 <p>Kaitai Struct is used in the following open source projects:</p>
                 <ul>
                     <li><a href="https://codisec.com/veles/">Veles</a> — binary data visualization and analysis tool</li>
+                    <li><a href="https://github.com/clin1234/veles">Veles-ng</a> — modern continuation of above tool </li>
                     <li><a href="https://mitmproxy.org/">mitmproxy</a> — an interactive man-in-the-middle traffic inspection and modification tool</li>
                     <li><a href="https://www.kismetwireless.net/">Kismet</a> — wireless network detector, sniffer, and intrusion detection system</li>
                     <li><a href="https://github.com/Deep-Symmetry/beat-link-trigger">Beat Link Trigger</a> — music performer app to trigger events based on Pioneer CDJs output</li>
